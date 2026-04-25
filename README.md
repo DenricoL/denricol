@@ -2,7 +2,7 @@
 
 
 <!-- art source https://www.reddit.com/r/cowboybebop/comments/1fm2qi2/guess_my_favorite_character 
-![edwongg](https://github.com/user-attachments/assets/6788baec-b333-4024-abd7-00283425d9b0)-->
+![edwongg](https://github.com/user-attachments/assets/6788baec-b333-4024-abd7-00283425d9b0)
 
 
 
@@ -36,3 +36,4 @@
   ![](https://komarev.com/ghpvc/?username=DenricoL&color=b9400b)  
     
   </div>
+-->
