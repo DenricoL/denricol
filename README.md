@@ -1,7 +1,6 @@
 <div align="center">
   <h1> Hello! </h1>
-  <p> Welcome to my profile :) </p>
-  <a href="https://dodo-desk.vercel.app/">check my website!</a>
+  <p>  :) </p>
   <br>
 </div>
 
